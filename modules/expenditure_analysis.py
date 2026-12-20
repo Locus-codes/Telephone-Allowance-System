@@ -1,0 +1,1 @@
+"""Expenditure analysis module placeholder."""
